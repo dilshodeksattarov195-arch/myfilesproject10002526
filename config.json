@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailvync",
+        "uuid": 7355712,
+        "checksum": "0dq3so"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
